@@ -11,6 +11,7 @@ We have the stackMode horizontally, and the argument type vertically.
 |`*` the times operator|
 |**string**           |   |   |
 |**number**           |string multi-duplication|multiplication|multiplication to each of the array's elements|
+|**space**            |   |   |sums up all the elements of the array (stackMode becomes float)|
 |`/` the slash operator|
 |**string**           |   |   |
 |**number**           |move character at index <argument>|float division|float division to each of the array's elements|
