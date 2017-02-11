@@ -27,3 +27,7 @@ Carrot has several data types which are used
 #Operators
 
 Operators depend on the stack type [and the datatype given as an argument to itself]. Nilads only depend on the stack type, while Monads depend on the datatype as well. More on operators can be found here in the wiki: [Monads](https://github.com/kritixilithos/Carrot/wiki/Operators-(Monads)) and [Nilads](https://github.com/kritixilithos/Carrot/wiki/Operators-(Nilads))
+
+#Input
+
+The input is automatically split into newlines into an array. To pop the top value of the input, `$` is used. This can be used in `c^rrot` mode and even as an argument to an operator, the stackMode decides whether the input should be interpreted as a float or a string. The `#` contains what is left of the input array, but in the form of a string (the elements of the array are joined by newlines). Again, this can also be used in `c^rrot` mode and as an argument to an operator. So far, this can only be used for string mode.
