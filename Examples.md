@@ -26,4 +26,4 @@ First we set the stack to the input using `#^`. Then we use `A ` to convert the 
 
 `$` in c^rrot mode pops the first value from the input array. See [The Language#Input](https://github.com/kritixilithos/Carrot/wiki/The-Language#input). After that, this value is converted to a number using `F`. Then we add it with `$`, the next value in the input array. The operator can be modified for other operations such as subtraction, addition, multiplication and division.
 
-> Note: an alternative at 1 more byte can be found in the earlier example. See [Examples#Sum-of-all-inputs](https://github.com/kritixilithos/Carrot/wiki/Examples#addition). However, this example can not only sum just 2 numbers, but any number of them.
+> Note: an alternative at 1 more byte can be found in the earlier example. See [Examples#Sum-of-all-inputs](https://github.com/kritixilithos/Carrot/wiki/Examples#sum-of-all-inputs). However, this example can not only sum just 2 numbers, but any number of them.
