@@ -16,3 +16,6 @@ We have the stackMode horizontally, and the argument type vertically.
 |**string**           |   |   |
 |**number**           |move character at index <argument>|float division|float division to each of the array's elements|
 |**regex**            |return matches of regex and convert to array mode| |
+|`S` convert to string (only a monad when stringMode is array)|
+|**number**           |join each element of the array with argument|
+|**string**           |join each element of the array with argument|
