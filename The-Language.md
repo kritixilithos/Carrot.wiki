@@ -16,7 +16,7 @@ Now it is worth noting that the language is built from misnomers. By "stack", I 
 
 Carrot has several data types which are used
 
-- **c^rrot**: this is the first data type implemented in Carrot and the whole language is based around this date type. The c^rrot  generally follows this format: `data^` where the caret `^` is used to indicate the end of `c^rrot`. Every character in a c^rrot is pushed to the stack
+- **c^rrot**: this is the first data type implemented in Carrot and the whole language is based around this date type. The c^rrot  generally follows this format: `data^` where the caret `^` is used to indicate the end of `c^rrot`. Every character in a c^rrot is pushed to the end of the stack. The down-caret `v` is also used in a similar fashion as the caret, but data in the down c^rrot is pushes to the beginning of the stack instead.
 
 - **String**: this is a string. `"data"`
 
